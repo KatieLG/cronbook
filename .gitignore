@@ -1,0 +1,27 @@
+# Swift Package Manager / build output
+.build/
+build/
+.swiftpm/
+DerivedData/
+*.xcodeproj
+xcuserdata/
+
+# Release artifacts
+*.dmg
+*.zip
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+.vscode/
+.idea/
+
+# Secrets / local config
+.env
+.env.*
+
+# Claude Code local settings
+.claude/settings.local.json

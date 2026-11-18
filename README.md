@@ -15,7 +15,7 @@ are healthy, which are failing and which have gone quiet.
 
 ## Every job at a glance
 
-<p align="center"><img src="docs/screenshots/cronbook-overview.jpg" width="800" alt="The Cronbook overview: six jobs as cards, each with a status badge, schedule, a strip of recent runs in green and red, and when it last and next runs"></p>
+<p align="center"><img src="docs/screenshots/cronbook-overview.png" width="800" alt="The Cronbook overview: six jobs as cards, each with a status badge, schedule, a strip of recent runs in green and red, and when it last and next runs"></p>
 
 Each card shows the job's last 20 runs as a strip of green and red, when it last ran and when it runs
 next. Counts across the top show how many jobs are healthy, failing, late or paused.
@@ -24,8 +24,8 @@ next. Counts across the top show how many jobs are healthy, failing, late or pau
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/cronbook-failing.jpg" alt="A failing Python job with its success rate, recent runs and a log showing the error"></td>
-    <td width="50%"><img src="docs/screenshots/cronbook-healthy.jpg" alt="A healthy Bash backup job with its schedule, last run, next run and log"></td>
+    <td width="50%"><img src="docs/screenshots/cronbook-failing.png" alt="A failing Python job with its success rate, recent runs and a log showing the error"></td>
+    <td width="50%"><img src="docs/screenshots/cronbook-healthy.png" alt="A healthy Bash backup job with its schedule, last run, next run and log"></td>
   </tr>
   <tr>
     <td align="center">A failing job shows its exit code, success rate and the error in its log.</td>
@@ -37,8 +37,8 @@ next. Counts across the top show how many jobs are healthy, failing, late or pau
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/cronbook-edit-bash.jpg" alt="Editing a Bash job that repeats every 5 minutes"></td>
-    <td width="50%"><img src="docs/screenshots/cronbook-edit-python.jpg" alt="Editing a Python job that runs at 08:30 on weekdays"></td>
+    <td width="50%"><img src="docs/screenshots/cronbook-edit-bash.png" alt="Editing a Bash job that repeats every 5 minutes"></td>
+    <td width="50%"><img src="docs/screenshots/cronbook-edit-python.png" alt="Editing a Python job that runs at 08:30 on weekdays"></td>
   </tr>
   <tr>
     <td align="center">Repeat every few minutes, hours or days.</td>

@@ -9,8 +9,6 @@
   <em>A macOS app for writing, scheduling and checking the scripts that run on their own.</em>
 </p>
 
-“Did the backup run last night?” “When did that sync last work?”
-
 Scheduled scripts on a Mac usually live in hand-written plists and run out of sight. Cronbook keeps
 them in one window: write a Bash or Python script, pick when it runs, and see straight away which jobs
 are healthy, which are failing and which have gone quiet.
